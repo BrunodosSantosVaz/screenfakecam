@@ -21,5 +21,6 @@ local.properties
 *.jks
 *.keystore
 keystore.properties
+/assinatura/
 # Pipeline output
 candidata/
